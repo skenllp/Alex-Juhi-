@@ -3855,3 +3855,12 @@ body.finale-particles .finale-fallback {
   color: #F3E4BE;
   text-shadow: 0 2px 24px rgba(231, 201, 122, .3);
 }
+
+/* ---------- Tall phones: opening art fills the screen (no band at top/bottom) ----------
+   The art is 9:16; cover trims only the outer side margins. Very narrow screens
+   (below 9:21) keep "contain" so the card text is never cut. */
+@media (max-aspect-ratio: 9/16) and (min-aspect-ratio: 9/21) {
+  #landing .landing-media > .cover-img,
+  #revealVideo,
+  #hero.scene--hero > picture.section-bg > img { object-fit: cover; object-position: center center; }
+}
