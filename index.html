@@ -19,8 +19,8 @@
   <meta property="og:title" content="Alex &amp; Juhi | Wedding Invitation">
   <meta property="og:description" content="Sunday, 17 January 2027 · St. Raphael's Syro Malabar Cathedral, Palakkad">
   <meta property="og:url" content="https://alex-juhi-1.vercel.app/">
-  <meta property="og:image" content="https://alex-juhi-1.vercel.app/wedding-invitation-og.jpg">
-  <meta property="og:image:secure_url" content="https://alex-juhi-1.vercel.app/wedding-invitation-og.jpg">
+  <meta property="og:image" content="https://alex-juhi-1.vercel.app/og-alex-juhi.jpg">
+  <meta property="og:image:secure_url" content="https://alex-juhi-1.vercel.app/og-alex-juhi.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -28,9 +28,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Alex &amp; Juhi | Wedding Invitation">
   <meta name="twitter:description" content="Sunday, 17 January 2027 · St. Raphael's Syro Malabar Cathedral, Palakkad">
-  <meta name="twitter:image" content="https://alex-juhi-1.vercel.app/wedding-invitation-og.jpg">
+  <meta name="twitter:image" content="https://alex-juhi-1.vercel.app/og-alex-juhi.jpg">
   <meta name="twitter:image:alt" content="Alex A Joby and Juhi Joseph — Wedding Invitation, 17 January 2027">
-  <link rel="image_src" href="https://alex-juhi-1.vercel.app/wedding-invitation-og.jpg">
+  <link rel="image_src" href="https://alex-juhi-1.vercel.app/og-alex-juhi.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,10 +38,10 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Marcellus&family=Jost:wght@200;300;400;500&display=swap">
 
   <!-- Critical media only: cover, intro video, hero -->
-  <link rel="preload" as="image" href="assets/images/cover/image.png" media="(min-width: 768px)" fetchpriority="high">
-  <link rel="preload" as="image" href="mobile.png" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/cover/image.webp" media="(min-width: 768px)" fetchpriority="high">
+  <link rel="preload" as="image" href="mobile.webp" media="(max-width: 767px)" fetchpriority="high">
   <link rel="preload" as="video" href="assets/video/alex-juhi-reveal.mp4" type="video/mp4">
-  <link rel="preload" as="image" href="invitation.png" fetchpriority="high">
+  <link rel="preload" as="image" href="invitation.webp" fetchpriority="high">
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/scenes.css">
@@ -146,7 +146,7 @@
      ============================================================ -->
   <section id="landing" class="scene--screen" aria-label="Wedding invitation cover">
     <div class="landing-media">
-      <img id="coverImg" class="cover-img section-bg" src="invitation.png" alt="" decoding="async"
+      <img id="coverImg" class="cover-img section-bg" src="invitation.webp" alt="" decoding="async"
         fetchpriority="high">
       <div class="cover-fallback" aria-hidden="true"></div>
     </div>
@@ -217,9 +217,9 @@
     <!-- ---------- HERO ---------- -->
     <section id="hero" class="scene scene--screen scene--hero" aria-busy="true">
       <picture class="section-bg">
-        <source id="heroDesktopSource" media="(min-width: 768px)" srcset="assets/images/cover/image.png">
-        <img id="heroImg" class="section-bg" src="mobile.png"
-          data-candidates="mobile.png, assets/images/cover/image.png, image.png, assets/images/hero/hero-bg.jpg" alt="Wedding invitation of Alex A Joby and Juhi Joseph — Sunday, 17 January 2027, 12:05 PM, St. Raphael's Syro Malabar Cathedral, Palakkad" width="720"
+        <source id="heroDesktopSource" media="(min-width: 768px)" srcset="assets/images/cover/image.webp">
+        <img id="heroImg" class="section-bg" src="mobile.webp"
+          data-candidates="mobile.webp, assets/images/cover/image.webp, image.png, assets/images/hero/hero-bg.jpg" alt="Wedding invitation of Alex A Joby and Juhi Joseph — Sunday, 17 January 2027, 12:05 PM, St. Raphael's Syro Malabar Cathedral, Palakkad" width="720"
           height="1280" decoding="async" fetchpriority="high">
       </picture>
 
@@ -425,8 +425,8 @@
         <div class="couple-grid">
           <article class="person card card--person reveal" data-delay="1">
             <div class="portrait">
-              <img class="portrait-img" loading="lazy" decoding="async" src="assets/images/portraits/groom.jpg"
-                alt="Illustrated portrait of Alex A Joby">
+              <img class="portrait-img" loading="lazy" decoding="async" src="assets/images/portraits/groom-alex.webp" width="600" height="800"
+                alt="Portrait of Alex A Joby">
               <span class="portrait-ring" aria-hidden="true"></span>
             </div>
             <p class="person-role">The Groom</p>
@@ -446,8 +446,8 @@
 
           <article class="person card card--person reveal" data-delay="2">
             <div class="portrait">
-              <img class="portrait-img" loading="lazy" decoding="async" src="assets/images/portraits/bride.jpg"
-                alt="Illustrated portrait of Juhi Joseph">
+              <img class="portrait-img" loading="lazy" decoding="async" src="assets/images/portraits/bride-juhi.webp" width="600" height="800"
+                alt="Portrait of Juhi Joseph">
               <span class="portrait-ring" aria-hidden="true"></span>
             </div>
             <p class="person-role">The Bride</p>
@@ -789,7 +789,7 @@
   </noscript>
 
   <!-- Background Music Audio & Floating Toggle Button -->
-  <audio id="bgAudio" src="music.mp3" loop preload="auto"></audio>
+  <audio id="bgAudio" src="music.mp3" loop preload="none"></audio>
 
   <button id="audioBtn" class="audio-disc" type="button" aria-label="Play music" aria-pressed="false" hidden>
     <span class="audio-disc__glow" aria-hidden="true"></span>

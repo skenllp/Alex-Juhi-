@@ -776,7 +776,7 @@ code {
   position: absolute;
   inset: -8%;
   z-index: 0;
-  background: url("../invitation.png") center / cover no-repeat;
+  background: url("../invitation.webp") center / cover no-repeat;
   filter: blur(28px) saturate(1.05);
   pointer-events: none;
 }
@@ -1574,6 +1574,17 @@ body:not(.is-revealed) #site * {
   font-size: 14px;
   color: rgba(243, 233, 214, .82);
   line-height: 1.8
+}
+
+/* Keep text light on the dark couple cards (.card p would otherwise win) */
+.card--person .person-role {
+  color: var(--gold-lt);
+  font-size: 11px
+}
+
+.card--person .person-line {
+  color: rgba(243, 233, 214, .82);
+  font-size: 14px
 }
 
 .person-place {
@@ -3766,13 +3777,13 @@ body.finale-particles .finale-fallback {
 
 /* ---------- Hero: show the whole invitation card, extend the backdrop ---------- */
 #hero::before {
-  background-image: url("../mobile.png");
+  background-image: url("../mobile.webp");
   z-index: 0;
   opacity: 0;
   transition: opacity .55s ease;
 }
 @media (min-width: 768px) {
-  #hero::before { background-image: url("../assets/images/cover/image.png"); }
+  #hero::before { background-image: url("../assets/images/cover/image.webp"); }
 }
 #hero.loaded::before { opacity: 1; }
 .scene--hero > picture.section-bg > img { object-fit: contain; }

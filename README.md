@@ -7,5 +7,5 @@ Static site (HTML/CSS/JS, no build step). Deploys to Vercel as-is.
   When the final domain is ready run `node set-site-url.js https://your-domain.com`.
 - **RSVP:** disabled until a backend/contact is supplied. Set `data-endpoint` on `#rsvpForm`, remove `data-pending`,
   and remove `disabled` from `#rsvpSubmit` (see comment in `js/main.js`).
-- **Opening video:** `assets/video/alex-juhi-reveal.mp4`; cover = `invitation.png` (video frame 1), hero = `mobile.png` (video last frame).
+- **Opening video:** `assets/video/alex-juhi-reveal.mp4`; cover = `invitation.webp` (video frame 1), hero = `mobile.webp` (video last frame).
 - **Music:** `music.mp3` was carried over from the template — confirm you are licensed to use it, or replace it.
