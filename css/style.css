@@ -3864,3 +3864,15 @@ body.finale-particles .finale-fallback {
   #revealVideo,
   #hero.scene--hero > picture.section-bg > img { object-fit: cover; object-position: center center; }
 }
+
+/* ---------- Phones: lift "Open Invitation" clear of the browser toolbar ---------- */
+@media (max-width: 767px) and (orientation: portrait) {
+  #landing { height: 100vh; height: 100dvh; min-height: 0; }
+  #landing > .landing-inner { padding-bottom: calc(9dvh + env(safe-area-inset-bottom)); }
+  #landing .landing-inner .divider { display: none; }
+  #landing .landing-names { margin-top: 6px; }
+  #landing .btn-open { margin-top: 16px; }
+}
+@media (max-width: 767px) and (max-height: 700px) and (orientation: portrait) {
+  #landing .landing-eyebrow { display: none; }
+}
